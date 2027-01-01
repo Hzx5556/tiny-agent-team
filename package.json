@@ -1,0 +1,22 @@
+{
+  "name": "tiny-agent-team",
+  "version": "0.1.0",
+  "description": "A tiny, dependency-free orchestrator-worker multi-agent demo: one lead agent plans, delegates, and checks the work of specialist subagents.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node src/cli.mjs demo",
+    "test": "node --test"
+  },
+  "keywords": [
+    "multi-agent",
+    "agent-orchestration",
+    "orchestrator-worker",
+    "subagents",
+    "ai-agents"
+  ]
+}
